@@ -3,7 +3,7 @@ body, html {
     padding: 0;
     width: 100%;
     height: 100%;
-    background-color: #2563eb; /* Solid blue background */
+    background-color: #f8f9fa; /* Off-white background */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -11,7 +11,7 @@ body, html {
 }
 
 .brand-name {
-    color: #ffffff; /* Solid white text */
+    color: #ff7300; /* Solid orange text */
     font-size: 5rem;
     font-weight: 700;
     margin: 0;
